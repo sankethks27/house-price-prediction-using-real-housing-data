@@ -1,0 +1,27 @@
+{
+  "raw_rows": 2930,
+  "raw_columns": 82,
+  "unique_parcels": 2930,
+  "duplicate_rows": 0,
+  "missing_target": 0,
+  "eligible_rows": 2930,
+  "development_rows": 2589,
+  "test_rows": 341,
+  "development_years": [
+    2006,
+    2007,
+    2008,
+    2009
+  ],
+  "test_year": 2010,
+  "overlapping_parcels": 0,
+  "post_sale_build_year_rows": 1,
+  "post_sale_remodel_year_rows": 3,
+  "raw_numeric_inputs": 22,
+  "raw_categorical_inputs": 14,
+  "model_numeric_features": 21,
+  "model_categorical_features": 14,
+  "source_archive_sha256": "13e2d24a129904f9edc92692f24330fea256a765eab7baf893b9695ca7031920",
+  "raw_csv_sha256": "764508fb0ad661a89c05e7ca0d7cb54d726b955ef12b88266f0770b18d19bd9c",
+  "scope": "Historical recorded sale prices in nominal US dollars. 2010 is reserved as the chronological holdout. Negative derived ages become missing. Exclude sale type, sale condition, IDs, and target from features."
+}

@@ -1,0 +1,11 @@
+Order,Lot Frontage,Lot Area,Overall Qual,Overall Cond,Year Built,Year Remod/Add,Yr Sold,Gr Liv Area,Total Bsmt SF,1st Flr SF,2nd Flr SF,Full Bath,Half Bath,Bsmt Full Bath,Bsmt Half Bath,Bedroom AbvGr,TotRms AbvGrd,Fireplaces,Garage Cars,Garage Area,Wood Deck SF,Open Porch SF,MS SubClass,MS Zoning,Neighborhood,Bldg Type,House Style,Lot Shape,Exter Qual,Foundation,Bsmt Qual,Kitchen Qual,Heating QC,Central Air,Garage Type,Garage Finish
+1,141.0,31770,6,5,1960,1960,2010,1656,1080.0,1656,0,1,0,1.0,0.0,3,7,2,2.0,528.0,210,62,020,RL,NAmes,1Fam,1Story,IR1,TA,CBlock,TA,TA,Fa,Y,Attchd,Fin
+2,80.0,11622,5,6,1961,1961,2010,896,882.0,896,0,1,0,0.0,0.0,2,5,0,1.0,730.0,140,0,020,RH,NAmes,1Fam,1Story,Reg,TA,CBlock,TA,TA,TA,Y,Attchd,Unf
+3,81.0,14267,6,6,1958,1958,2010,1329,1329.0,1329,0,1,1,0.0,0.0,3,6,0,1.0,312.0,393,36,020,RL,NAmes,1Fam,1Story,IR1,TA,CBlock,TA,Gd,TA,Y,Attchd,Unf
+4,93.0,11160,7,5,1968,1968,2010,2110,2110.0,2110,0,2,1,1.0,0.0,3,8,2,2.0,522.0,0,0,020,RL,NAmes,1Fam,1Story,Reg,Gd,CBlock,TA,Ex,Ex,Y,Attchd,Fin
+5,74.0,13830,5,5,1997,1998,2010,1629,928.0,928,701,2,1,0.0,0.0,3,6,1,2.0,482.0,212,34,060,RL,Gilbert,1Fam,2Story,IR1,TA,PConc,Gd,TA,Gd,Y,Attchd,Fin
+6,78.0,9978,6,6,1998,1998,2010,1604,926.0,926,678,2,1,0.0,0.0,3,7,1,2.0,470.0,360,36,060,RL,Gilbert,1Fam,2Story,IR1,TA,PConc,TA,Gd,Ex,Y,Attchd,Fin
+7,41.0,4920,8,5,2001,2001,2010,1338,1338.0,1338,0,2,0,1.0,0.0,2,6,0,2.0,582.0,0,0,120,RL,StoneBr,TwnhsE,1Story,Reg,Gd,PConc,Gd,Gd,Ex,Y,Attchd,Fin
+8,43.0,5005,8,5,1992,1992,2010,1280,1280.0,1280,0,2,0,0.0,0.0,2,5,0,2.0,506.0,0,82,120,RL,StoneBr,TwnhsE,1Story,IR1,Gd,PConc,Gd,Gd,Ex,Y,Attchd,RFn
+9,39.0,5389,8,5,1995,1996,2010,1616,1595.0,1616,0,2,0,1.0,0.0,2,5,1,2.0,608.0,237,152,120,RL,StoneBr,TwnhsE,1Story,IR1,Gd,PConc,Gd,Gd,Ex,Y,Attchd,RFn
+10,60.0,7500,7,5,1999,1999,2010,1804,994.0,1028,776,2,1,0.0,0.0,3,7,1,2.0,442.0,140,60,060,RL,Gilbert,1Fam,2Story,Reg,TA,PConc,TA,Gd,Gd,Y,Attchd,Fin

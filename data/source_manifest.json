@@ -1,0 +1,15 @@
+{
+  "dataset": "Ames Housing (ames_raw)",
+  "original_creator": "Dean De Cock (2011)",
+  "publisher": "Journal of Statistics Education, 19(3)",
+  "paper_url": "https://doi.org/10.1080/10691898.2011.11889627",
+  "package": "AmesHousing 0.0.4 (Max Kuhn et al.)",
+  "package_url": "https://cran.r-project.org/package=AmesHousing",
+  "package_download": "https://cran.r-project.org/src/contrib/AmesHousing_0.0.4.tar.gz",
+  "source_package_license": "GPL-2 as stated in DESCRIPTION",
+  "archive_file": "original/AmesHousing_0.0.4.tar.gz",
+  "archive_member": "AmesHousing/data/ames_raw.rda",
+  "conversion": "ames_raw tibble exported with pyreadr 0.5.9 to CSV. Blank values denote missing data; leading-zero IDs and string codes preserved. No synthetic rows.",
+  "source_archive_sha256": "13e2d24a129904f9edc92692f24330fea256a765eab7baf893b9695ca7031920",
+  "raw_csv_sha256": "764508fb0ad661a89c05e7ca0d7cb54d726b955ef12b88266f0770b18d19bd9c"
+}

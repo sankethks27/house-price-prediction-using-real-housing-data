@@ -1,0 +1,36 @@
+feature,kind,development_missing_count,development_missing_pct
+Lot Frontage,numeric,439,16.956353804557743
+Lot Area,numeric,0,0.0
+Overall Qual,numeric,0,0.0
+Overall Cond,numeric,0,0.0
+Gr Liv Area,numeric,0,0.0
+Total Bsmt SF,numeric,1,0.03862495171881035
+1st Flr SF,numeric,0,0.0
+2nd Flr SF,numeric,0,0.0
+Full Bath,numeric,0,0.0
+Half Bath,numeric,0,0.0
+Bsmt Full Bath,numeric,2,0.0772499034376207
+Bsmt Half Bath,numeric,2,0.0772499034376207
+Bedroom AbvGr,numeric,0,0.0
+TotRms AbvGrd,numeric,0,0.0
+Fireplaces,numeric,0,0.0
+Garage Cars,numeric,1,0.03862495171881035
+Garage Area,numeric,1,0.03862495171881035
+Wood Deck SF,numeric,0,0.0
+Open Porch SF,numeric,0,0.0
+age_at_sale,numeric,1,0.03862495171881035
+years_since_remodel,numeric,3,0.11587485515643105
+MS SubClass,categorical,0,0.0
+MS Zoning,categorical,0,0.0
+Neighborhood,categorical,0,0.0
+Bldg Type,categorical,0,0.0
+House Style,categorical,0,0.0
+Lot Shape,categorical,0,0.0
+Exter Qual,categorical,0,0.0
+Foundation,categorical,0,0.0
+Bsmt Qual,categorical,73,2.8196214754731557
+Kitchen Qual,categorical,0,0.0
+Heating QC,categorical,0,0.0
+Central Air,categorical,0,0.0
+Garage Type,categorical,134,5.175743530320586
+Garage Finish,categorical,136,5.252993433758208

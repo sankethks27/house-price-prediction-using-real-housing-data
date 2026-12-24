@@ -1,0 +1,41 @@
+{
+  "selected_model": "Log-target gradient boosting",
+  "selected_kind": "log_gb",
+  "selected_parameters": {
+    "max_depth": 3,
+    "n_estimators": 250,
+    "learning_rate": 0.05
+  },
+  "selection_metric": "mean validation MAE across three expanding calendar-year folds",
+  "validation_years": [
+    2007,
+    2008,
+    2009
+  ],
+  "development_rows": 2589,
+  "test_rows": 341,
+  "test_year": 2010,
+  "selected_mean_cv_mae_usd": 16206.00412752266,
+  "test": {
+    "mae_usd": 15100.447362497738,
+    "rmse_usd": 22268.403485522027,
+    "r2": 0.9107085071379076,
+    "median_absolute_error_usd": 10365.670636770315,
+    "mean_prediction_minus_actual_usd": -2444.207928849274,
+    "within_10_pct_share": 0.6891495601173021
+  },
+  "median_baseline_test": {
+    "mae_usd": 52386.284457478,
+    "rmse_usd": 75343.70148388819,
+    "r2": -0.022176342325189724,
+    "median_absolute_error_usd": 36500.0,
+    "mean_prediction_minus_actual_usd": -11097.598240469208,
+    "within_10_pct_share": 0.20821114369501467
+  },
+  "mae_reduction_vs_baseline_pct": 71.17480745412517,
+  "development_target_median": 161500.0,
+  "test_actual_median": 155000.0,
+  "test_prediction_median": 154528.6721265259,
+  "test_scope": "Held-out 2010 sales, Ames, Iowa; nominal historical US dollars. Not current valuations or evidence of accuracy outside this market and time.",
+  "interpretation": "Prediction errors are measured on withheld historical transactions. No causal variable effects, no supervised classification accuracy."
+}

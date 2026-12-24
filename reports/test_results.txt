@@ -1,0 +1,15 @@
+test_01_source_provenance (test_project.TestHousePriceProject.test_01_source_provenance) ... ok
+test_02_chronological_split (test_project.TestHousePriceProject.test_02_chronological_split) ... ok
+test_03_feature_construction_leakage (test_project.TestHousePriceProject.test_03_feature_construction_leakage) ... ok
+test_04_cv_is_chronological (test_project.TestHousePriceProject.test_04_cv_is_chronological) ... ok
+test_05_selection_and_final_metrics (test_project.TestHousePriceProject.test_05_selection_and_final_metrics) ... ok
+test_06_saved_pipeline_and_training_preprocessing (test_project.TestHousePriceProject.test_06_saved_pipeline_and_training_preprocessing) ... ok
+test_07_real_prediction_example (test_project.TestHousePriceProject.test_07_real_prediction_example) ... ok
+test_08_invalid_and_unknown_input (test_project.TestHousePriceProject.test_08_invalid_and_unknown_input) ... ok
+test_09_diagnostic_tables (test_project.TestHousePriceProject.test_09_diagnostic_tables) ... ok
+test_10_executed_notebook (test_project.TestHousePriceProject.test_10_executed_notebook) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.246s
+
+OK

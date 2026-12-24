@@ -1,0 +1,22 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "jupyterlab": null,
+    "ipykernel": "7.4.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "nbconvert": "7.18.0",
+    "IPython": "9.19.1",
+    "pyreadr": "0.5.9",
+    "narwhals": "2.31.0"
+  },
+  "notes": "Python notebook executed in-process with IPython; Windows JupyterLab not exercised. Null means not available in the build runtime; JupyterLab is supplied in requirements.txt. pyreadr/narwhals optional source conversion requirements."
+}
