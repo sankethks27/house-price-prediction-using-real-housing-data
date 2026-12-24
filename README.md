@@ -4,7 +4,7 @@
 
 ### House Price Prediction Dashboard
 
-![House Price Prediction](reports/figures)
+![House Price Prediction](reports/house_price_prediction_overview.png)
 
 **Phase 21 | Data Science Portfolio Projects | Intermediate**
 
