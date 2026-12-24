@@ -1,4 +1,11 @@
 # Project 08 — House Price Prediction
+
+## Project Results
+
+### House Price Prediction Dashboard
+
+![House Price Prediction](screenshots/dashboard.png)
+
 **Phase 21 | Data Science Portfolio Projects | Intermediate**
 
 Predict historical recorded residential sale prices using real Ames Housing data, Python, Pandas, regression, chronological validation, feature engineering and a reproducible scoring pipeline.
