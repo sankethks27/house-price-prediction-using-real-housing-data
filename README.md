@@ -6,6 +6,10 @@
 
 ![House Price Prediction](reports/house_price_prediction_overview.png)
 
+## Streamlit Live Application
+
+https://sanketh-house-price-prediction-using-real-housing-data.streamlit.app/
+
 **Phase 21 | Data Science Portfolio Projects | Intermediate**
 
 Predict historical recorded residential sale prices using real Ames Housing data, Python, Pandas, regression, chronological validation, feature engineering and a reproducible scoring pipeline.
